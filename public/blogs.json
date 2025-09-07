@@ -1,0 +1,105 @@
+[
+    {
+        "id":1,
+
+        "title":"Vintage Leica M3 Camera",
+
+        "description":" It work by focusing light onto a light ",
+
+        "currentBidPrice":2850,
+
+        "timeLeft":"1 Days left",
+
+        "bidsCount":1,
+
+        "image":"https://i.ibb.co.com/PZTjr374/Bid1-min.png"
+
+    },
+
+
+    {
+        "id":"2",
+
+        "title":"1965 Gibson SG Standard Electric Guitar",
+
+        "description":" It's played by plucking or strumming ",
+
+        "currentBidPrice":2950,
+
+        "timeLeft":"2 Days left",
+
+        "bidsCount":2,
+
+        "image":"https://i.ibb.co.com/fzfyqYTX/Bid2-min.png"
+
+    },
+
+
+    {
+        "id":3,
+
+        "title":"Original Apple Macintosh 128K (1984)",
+
+        "description":" This is just as nice as that for elegent",
+
+        "currentBidPrice":3650,
+
+        "timeLeft":"3 Days left",
+
+        "bidsCount":3,
+
+        "image":"https://i.ibb.co.com/gNNFRpm/Bid3-min.png"
+
+    },
+
+    {
+        "id":4,
+
+        "title":"Rolex Submariner 16610",
+
+        "description":"This watchess epitot timeless superb",
+
+        "currentBidPrice":1850,
+
+        "timeLeft":"4 Days left",
+
+        "bidsCount":4,
+
+        "image":"https://i.ibb.co.com/S7xWdLcx/Bid4-min.png"
+
+    },
+
+    {
+        "id":5,
+
+        "title":"First Edition 'The Great Gatsby' by F. Scott Fitzgerald",
+
+        "description":"The story a Jay Gatsby self- depend",
+
+        "currentBidPrice":1150,
+
+        "timeLeft":"5 Days left",
+
+        "bidsCount":5,
+
+        "image":"https://i.ibb.co.com/1f5NDpnd/Bid6-min.png"
+
+    },
+
+    {
+        "id":6,
+
+        "title":"Mid-Century Modern Eames Loungeeg Chair",
+
+        "description":" Typically designed for by this person",
+
+        "currentBidPrice":1050,
+
+        "timeLeft":"6 Days left",
+
+        "bidsCount":6,
+
+        "image":"https://i.ibb.co.com/jth9fF1/Bid5-min.png"
+
+    }
+]
